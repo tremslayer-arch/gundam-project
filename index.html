@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gunplay – Gundam</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="logo">Gunplay</div>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#features">Key Features</a></li>
+    <li><a href="#stats">Key Stats</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>GUNDAM</h1>
+    <p>
+      Gunpla is a line of Gundam plastic model kits that bring iconic
+      mobile suits to life with incredible detail.
+    </p>
+    <button class="hero-btn" onclick="scrollToSection('products')">
+  Explore Gunplay
+</button>
+  </div>
+
+  <div class="hero-image">
+    <img src="https://i.pinimg.com/1200x/77/48/02/774802af3542e0c98866575c50f43fa0.jpg" alt="Gundam" />
+  </div>
+</section>
+
+<section class="features" id="features">
+  <h2 class="section-title">Latest Gundam Series</h2>
+
+  <div class="series-wrapper">
+    <button class="series-arrow left">&#10094;</button>
+
+    <div class="series-track">
+      <div class="series-card active">
+        <img src="img/ask.jpg">
+        <h4>Mobile Suit Gundam: The Origin I</h4>
+        <span>2024 · Universal Century</span>
+      </div>
+
+      <div class="series-card">
+        <img src="img/sheesh.jpg">
+        <h4>Mobile Suit Gundam: Silver Phantom</h4>
+        <span>2024 · Universal Century</span>
+      </div>
+
+      <div class="series-card">
+        <img src="img/Gundam SEED Freedom Movie Poster and Synopsis Released.jpg">
+        <h4>Mobile Suit Gundam SEED FREEDOM</h4>
+        <span>2024 · Alternative Timeline</span>
+      </div>
+
+      <div class="series-card">
+        <img src="img/hathaway.jpg">
+        <h4>Mobile Suit Gundam Hathaway</h4>
+        <span>2026 · Universal Century</span>
+      </div>
+
+      <div class="series-card">
+        <img src="img/witch.jpg">
+        <h4>The Witch from Mercury</h4>
+        <span>2023 · Alternate Timeline</span>
+      </div>
+    </div>
+
+    <button class="series-arrow right">&#10095;</button>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="stats" class="stats reveal">
+  <h2>Key Statistics</h2>
+  <div class="stats-box">
+    <div>100M+ Kits Sold</div>
+    <div>⭐⭐⭐⭐⭐ Rated</div>
+    <div>40+ Years Legacy</div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="products reveal">
+  <h2 class="section-title">Find Your Dream Gunpla</h2>
+
+  <div class="product-grid">
+    <div class="product-card">
+      <img src="img/RX-93-V2 Hi-Nu Gundam.jpg">
+      <h3>Hi-Nu Gundam</h3>
+      <button onclick="buy()">Buy Now</button>
+    </div>
+
+    <div class="product-card">
+      <img src="img/download (1).jpg">
+      <h3>Gundam Barbatos</h3>
+      <button onclick="buy()">Buy Now</button>
+    </div>
+
+    <div class="product-card">
+      <img src="img/lfrith.jpg">
+      <h3>Gundam Lfrith</h3>
+      <button onclick="buy()">Buy Now</button>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact reveal">
+  <h2 class="section-title">Contact Us</h2>
+  <button onclick="contact()">Contact Support</button>
+</section>
+
+<footer>
+  © 2026 Gunplay. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
